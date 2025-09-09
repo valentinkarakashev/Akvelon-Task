@@ -22,6 +22,7 @@ namespace Akvelon_Task
             }
 
             string pattern = "([A-Za-z0-9']+)";
+
             var tokens = Regex.Split(input, pattern);
 
             int wordIndex = 0;
@@ -30,6 +31,7 @@ namespace Akvelon_Task
             for (int i = 0; i < tokens.Length; i++)
             {
                 string t = tokens[i];
+
                 if (string.IsNullOrEmpty(t))
                 {
                     continue;
